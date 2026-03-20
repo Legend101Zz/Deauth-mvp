@@ -35,3 +35,8 @@ The easiest way to deploy your Next.js app is to use the [Vercel Platform](https
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
 # eye_next_frontend
+
+## Development log
+
+### 2026-03-20
+- Simplify the failure path so the narrow case stops going through the wide path.
