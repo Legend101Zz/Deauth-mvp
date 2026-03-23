@@ -45,3 +45,6 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/deploym
 - Guard the auth flow so a stale cache cannot outlive its source.
 - Trace the token refresh so the two paths can no longer disagree.
 - Trace the failure path so the old behaviour stays reachable behind the same flag.
+
+### 2026-03-23
+- Tighten the session store so the message is written once and read by everyone.
