@@ -48,3 +48,6 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/deploym
 
 ### 2026-03-23
 - Tighten the session store so the message is written once and read by everyone.
+
+### 2026-03-25
+- Instrument the auth flow so the ordering holds across runs.
