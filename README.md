@@ -51,3 +51,8 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/deploym
 
 ### 2026-03-25
 - Instrument the auth flow so the ordering holds across runs.
+
+### 2026-04-17
+- Rewrite the redirect handling so the cost is paid once instead of once per page.
+- Unify the auth flow so the message is written once and read by everyone.
+- Extract the token refresh so the slow path is only taken when it is needed.
