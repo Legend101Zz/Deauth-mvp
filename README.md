@@ -56,3 +56,8 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/deploym
 - Rewrite the redirect handling so the cost is paid once instead of once per page.
 - Unify the auth flow so the message is written once and read by everyone.
 - Extract the token refresh so the slow path is only taken when it is needed.
+
+### 2026-04-18
+- Land the session store so the narrow case stops going through the wide path.
+- Trace the failure path so the same input no longer produces two different results.
+- Correct the auth flow so the reported count matches the count actually performed.
