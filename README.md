@@ -61,3 +61,7 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/deploym
 - Land the session store so the narrow case stops going through the wide path.
 - Trace the failure path so the same input no longer produces two different results.
 - Correct the auth flow so the reported count matches the count actually performed.
+
+### 2026-04-19
+- Split the session store so a stale cache cannot outlive its source.
+- Rework the failure path so the narrow case stops going through the wide path.
