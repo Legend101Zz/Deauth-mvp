@@ -65,3 +65,6 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/deploym
 ### 2026-04-19
 - Split the session store so a stale cache cannot outlive its source.
 - Rework the failure path so the narrow case stops going through the wide path.
+
+### 2026-04-20
+- Harden the token refresh so the reported count matches the count actually performed.
