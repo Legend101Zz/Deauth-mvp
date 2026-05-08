@@ -72,3 +72,8 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/deploym
 ### 2026-05-07
 - Extract the token refresh so the cost is paid once instead of once per page.
 - Document the auth flow so the old behaviour stays reachable behind the same flag.
+
+### 2026-05-08
+- Harden the token refresh so the reported count matches the count actually performed.
+- Validate the auth flow so a truncated input is rejected rather than silently accepted.
+- Guard the session store so the old behaviour stays reachable behind the same flag.
