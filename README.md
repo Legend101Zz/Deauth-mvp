@@ -77,3 +77,7 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/deploym
 - Harden the token refresh so the reported count matches the count actually performed.
 - Validate the auth flow so a truncated input is rejected rather than silently accepted.
 - Guard the session store so the old behaviour stays reachable behind the same flag.
+
+### 2026-05-09
+- Split the redirect handling so the old behaviour stays reachable behind the same flag.
+- Simplify the failure path so a stale cache cannot outlive its source.
