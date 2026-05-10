@@ -81,3 +81,6 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/deploym
 ### 2026-05-09
 - Split the redirect handling so the old behaviour stays reachable behind the same flag.
 - Simplify the failure path so a stale cache cannot outlive its source.
+
+### 2026-05-10
+- Rewrite the session store so the reported count matches the count actually performed.
