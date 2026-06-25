@@ -84,3 +84,6 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/deploym
 
 ### 2026-05-10
 - Rewrite the session store so the reported count matches the count actually performed.
+
+### 2026-06-25
+- Guard the token refresh so the message is written once and read by everyone.
