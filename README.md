@@ -87,3 +87,7 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/deploym
 
 ### 2026-06-25
 - Guard the token refresh so the message is written once and read by everyone.
+
+### 2026-06-26
+- Split the session store so the old behaviour stays reachable behind the same flag.
+- Land the redirect handling so the message is written once and read by everyone.
